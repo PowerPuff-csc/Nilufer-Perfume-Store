@@ -1,0 +1,1670 @@
+.archive-page.finder-page {
+  color: #f8f5ef;
+}
+
+.archive-hero.finder-hero {
+  align-items: flex-end;
+  color: #f8f5ef;
+}
+
+.archive-hero .finder-hero-content {
+  max-width: 760px;
+}
+
+.archive-hero h1,
+.archive-hero .lead,
+.archive-hero .eyebrow,
+.archive-hero .eyebrow .shiny-text {
+  color: #f8f5ef;
+}
+
+.archive-hero .lead {
+  color: #f1e7dc;
+}
+
+.archive-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.archive-hero-actions .cinema-link {
+  margin-top: 0;
+  color: #f8f5ef;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid;
+  padding: 0 0 8px;
+  cursor: pointer;
+}
+
+.archive-hero-shade {
+  background:
+    linear-gradient(90deg, rgba(16, 10, 9, 0.78) 0%, rgba(16, 10, 9, 0.28) 55%, transparent 100%),
+    linear-gradient(180deg, rgba(16, 10, 9, 0.2), rgba(16, 10, 9, 0.55));
+}
+
+.archive-modal {
+  width: min(980px, 100%);
+  max-height: calc(100svh - 40px);
+  overflow: auto;
+  color: #211916;
+}
+
+.archive-modal .scent-families,
+.archive-modal .archive-library {
+  padding: 28px 0 12px;
+}
+
+.archive-modal .scent-search {
+  margin: 18px 0;
+}
+
+.archive-search-band {
+  padding: 48px 8vw 12px;
+  background: #f8f5ef;
+}
+
+.scent-search {
+  position: relative;
+  max-width: 820px;
+}
+
+.scent-search-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid rgba(33, 25, 22, 0.22);
+  padding: 12px 0;
+}
+
+.scent-search-field input {
+  flex: 1;
+  border: 0;
+  background: transparent;
+  outline: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 26px;
+  font-style: italic;
+  color: #211916;
+}
+
+.scent-search-field button {
+  border: 0;
+  background: none;
+  color: #211916;
+  cursor: pointer;
+}
+
+.scent-search-results {
+  position: absolute;
+  z-index: 5;
+  left: 0;
+  right: 0;
+  top: calc(100% + 8px);
+  background: #f8f5ef;
+  border: 1px solid rgba(33, 25, 22, 0.12);
+  padding: 22px 24px;
+  display: grid;
+  gap: 18px;
+  box-shadow: 0 24px 50px rgba(33, 25, 22, 0.08);
+}
+
+.scent-search-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  padding: 10px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(33, 25, 22, 0.08);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+}
+
+.scent-search-row strong {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.scent-search-row span {
+  font-size: 12px;
+  color: #59443d;
+}
+
+.scent-families {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 8vw;
+  padding: 80px 8vw 40px;
+  background:
+    radial-gradient(circle at 88% 20%, var(--family-glow, rgba(176, 92, 108, 0.16)), transparent 42%),
+    #f8f5ef;
+  transition: background 0.8s ease;
+}
+
+.scent-family-index h2,
+.archive-library h2 {
+  font-size: clamp(3rem, 5vw, 5.4rem);
+  line-height: 0.88;
+  margin: 10px 0 28px;
+}
+
+.scent-family-index ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.scent-family-index button {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  width: 100%;
+  padding: 11px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(33, 25, 22, 0.1);
+  background: none;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(28px, 3vw, 40px);
+  text-align: left;
+  cursor: pointer;
+  color: rgba(33, 25, 22, 0.42);
+  transition: color 0.3s ease;
+}
+
+.scent-family-index button span {
+  font-family: Manrope, sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+}
+
+.scent-family-index button.is-active,
+.scent-family-index button:hover,
+.scent-family-index button:focus-visible {
+  color: #211916;
+}
+
+.scent-family-panel .lead {
+  max-width: 460px;
+}
+
+.scent-family-mood {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8c3446;
+}
+
+.scent-family-notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 22px 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.scent-family-refs {
+  color: #59443d;
+  font-size: 14px;
+}
+
+.archive-library {
+  padding: 40px 8vw 110px;
+  scroll-margin-top: 92px;
+}
+
+.archive-library-head {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 40px;
+  align-items: end;
+  margin-bottom: 28px;
+}
+
+.scent-filters-desktop {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 22px;
+}
+
+.scent-filters label {
+  display: grid;
+  gap: 6px;
+}
+
+.scent-filters label span,
+.scent-filters legend {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #8c3446;
+}
+
+.scent-filters select,
+.scent-filters input[type="search"] {
+  border: 0;
+  border-bottom: 1px solid rgba(33, 25, 22, 0.22);
+  background: transparent;
+  padding: 8px 0;
+  outline: 0;
+}
+
+.scent-filters-toggle,
+.scent-filter-sheet {
+  display: none;
+}
+
+.scent-ref-list {
+  display: grid;
+  border-top: 1px solid rgba(33, 25, 22, 0.14);
+}
+
+.scent-ref-row {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr 0.6fr 1fr;
+  gap: 18px;
+  align-items: baseline;
+  width: 100%;
+  padding: 18px 0;
+  border: 0;
+  border-bottom: 1px solid rgba(33, 25, 22, 0.1);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+  color: inherit;
+}
+
+.scent-ref-row:hover,
+.scent-ref-row:focus-visible {
+  color: #8c3446;
+}
+
+.scent-ref-row strong {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.scent-ref-house,
+.scent-ref-family {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.scent-ref-notes {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  color: #59443d;
+}
+
+.archive-empty {
+  padding: 40px 0;
+  color: #59443d;
+}
+
+.scent-detail-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(16, 10, 9, 0.28);
+  backdrop-filter: blur(16px);
+}
+
+.scent-detail {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(520px, 100%);
+  overflow: auto;
+  padding: 42px 36px 48px;
+  background: #f8f5ef;
+  color: #211916;
+}
+
+.scent-detail-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.scent-detail h2 {
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 0.9;
+  margin: 8px 0 10px;
+}
+
+.scent-detail-disclaimer {
+  font-size: 18px;
+}
+
+.scent-detail-pyramid {
+  display: grid;
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.scent-detail-pyramid h3 {
+  margin: 4px 0 0;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.scent-meters {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.scent-meters li {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  gap: 12px;
+  align-items: center;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.scent-meters b {
+  display: block;
+  height: 1px;
+  background: rgba(33, 25, 22, 0.12);
+}
+
+.scent-meters i {
+  display: block;
+  height: 1px;
+  background: #8c3446;
+}
+
+.scent-detail-bridge .button {
+  margin-top: 18px;
+}
+
+.atelier-page {
+  position: relative;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  color: #f8f5ef;
+  background: #140e0c;
+}
+
+.atelier-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 72% 42%, var(--atelier-glow, rgba(176, 122, 62, 0.16)), transparent 36%),
+    linear-gradient(180deg, #1a1210, #120c0b);
+  transition: background 1.1s ease;
+}
+
+.atelier-page.is-reveal .atelier-glow {
+  background:
+    radial-gradient(circle at 28% 48%, rgba(232, 186, 150, 0.32), transparent 40%),
+    radial-gradient(circle at 78% 28%, var(--atelier-glow, rgba(200, 120, 100, 0.22)), transparent 38%),
+    linear-gradient(180deg, #3c2a22, #261812);
+}
+
+.atelier-stage {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  min-height: 0;
+}
+
+.atelier-page.is-reveal .atelier-stage {
+  grid-template-columns: 1.05fr 0.95fr;
+  height: 100%;
+  min-height: 0;
+}
+
+.atelier-page.is-reveal .atelier-panel {
+  overflow: hidden;
+  padding: 16px 4vw 16px 0;
+  align-items: center;
+}
+
+.atelier-page.is-reveal .atelier-flow,
+.atelier-page.is-reveal .scent-result {
+  width: min(560px, 100%);
+  height: 100%;
+  max-height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+.atelier-page.is-reveal .scent-result {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.atelier-page.is-reveal .scent-result h2 {
+  font-size: clamp(2.1rem, 3.6vw, 3.4rem);
+  margin: 6px 0 10px;
+}
+
+.atelier-page.is-reveal .scent-result .lead {
+  font-size: 16px;
+  line-height: 1.4;
+  max-width: 520px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.atelier-page.is-reveal .scent-result-meta {
+  margin: 12px 0 10px;
+  gap: 8px 18px;
+}
+
+.atelier-page.is-reveal .scent-result-meta dd {
+  font-size: 16px;
+}
+
+.atelier-page.is-reveal .scent-result-profile {
+  margin: 0 0 10px;
+  gap: 6px;
+}
+
+.atelier-page.is-reveal .scent-result-profile b,
+.atelier-page.is-reveal .scent-result-profile i {
+  height: 3px;
+}
+
+.atelier-page.is-reveal .scent-result-profile b {
+  background: rgba(248, 245, 239, 0.16);
+}
+
+.atelier-page.is-reveal .scent-result-profile i {
+  background: #e8c4a8;
+}
+
+.atelier-page.is-reveal .scent-result-status {
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+
+.atelier-page.is-reveal .scent-result-actions {
+  margin-top: 10px;
+  gap: 12px 16px;
+}
+
+.atelier-page.is-reveal .atelier-bottle .magic-particles {
+  z-index: 2;
+  mix-blend-mode: screen;
+}
+
+.atelier-page.is-reveal .bottle-canvas {
+  width: min(380px, 78%);
+  height: min(72vh, 560px);
+}
+
+.atelier-bottle,
+.atelier-panel {
+  min-height: 0;
+}
+
+.atelier-bottle {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.bottle-canvas {
+  position: relative;
+  width: min(420px, 86%);
+  height: min(78vh, 640px);
+  overflow: hidden;
+}
+
+.bottle-canvas canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.bottle-nameplate {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.bottle-nameplate small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 0.28em;
+}
+
+.bottle-nameplate strong {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.label-dark .bottle-nameplate,
+.bottle-nameplate.label-dark {
+  color: #f8f5ef;
+}
+
+.label-gold {
+  color: #e8d2a2;
+}
+
+.bottle-loader,
+.bottle-fallback {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  text-align: center;
+}
+
+.bottle-loader span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #e8d2a2;
+  animation: bottle-pulse 1.6s ease infinite;
+}
+
+.bottle-fallback img {
+  max-height: 72%;
+  object-fit: contain;
+}
+
+.atelier-panel {
+  overflow: auto;
+  padding: 28px 5vw 28px 0;
+  display: flex;
+  align-items: stretch;
+}
+
+.atelier-intro,
+.atelier-flow {
+  width: min(640px, 100%);
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.atelier-intro h1,
+.atelier-flow h2,
+.scent-result h2 {
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
+  line-height: 0.88;
+  margin: 10px 0 16px;
+}
+
+.atelier-whisper,
+.atelier-inspired {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  color: rgba(248, 245, 239, 0.7);
+}
+
+.composition-progress {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+}
+
+.composition-progress li {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(248, 245, 239, 0.38);
+}
+
+.composition-progress .is-active {
+  color: #e8c4a8;
+}
+
+.choice-board,
+.note-selector,
+.intensity-scale {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.choice-board button,
+.note-selector button,
+.intensity-scale button,
+.bottle-config button {
+  border: 1px solid rgba(248, 245, 239, 0.16);
+  background: rgba(248, 245, 239, 0.04);
+  color: #f8f5ef;
+  text-align: left;
+  padding: 16px 18px;
+  cursor: pointer;
+  min-height: 72px;
+}
+
+.choice-board strong,
+.note-selector strong,
+.intensity-scale strong {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.choice-board span,
+.note-selector span,
+.intensity-scale span {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: rgba(248, 245, 239, 0.62);
+}
+
+.choice-board .is-active,
+.note-selector .is-active,
+.intensity-scale .is-active,
+.bottle-config .is-active {
+  border-color: rgba(232, 196, 168, 0.7);
+  background: rgba(232, 196, 168, 0.1);
+}
+
+.choice-board button:focus-visible,
+.note-selector button:focus-visible,
+.intensity-scale button:focus-visible,
+.atelier-nav button:focus-visible,
+.scent-ref-row:focus-visible,
+.scent-family-index button:focus-visible {
+  outline: 1px solid #e8c4a8;
+  outline-offset: 3px;
+}
+
+.atelier-memory,
+.atelier-name {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.atelier-memory textarea,
+.atelier-name input {
+  border: 0;
+  border-bottom: 1px solid rgba(248, 245, 239, 0.28);
+  background: transparent;
+  color: #f8f5ef;
+  padding: 12px 0;
+  outline: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.bottle-config {
+  display: grid;
+  gap: 22px;
+  margin-top: 12px;
+}
+
+.bottle-config fieldset {
+  border: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.bottle-config button {
+  min-height: 44px;
+  padding: 10px 14px;
+}
+
+.bottle-config button::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--swatch, transparent);
+}
+
+.atelier-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 13px 22px;
+  border: 1px solid rgba(243, 222, 191, 0.55);
+  background: rgba(243, 222, 191, 0.08);
+  color: #f8f5ef;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 10px;
+  cursor: pointer;
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    color 0.35s ease;
+}
+
+.atelier-btn:hover,
+.atelier-btn:focus-visible {
+  background: #f3debf;
+  border-color: #f3debf;
+  color: #211916;
+}
+
+.atelier-btn-ghost {
+  margin-top: 0;
+  padding: 13px 4px;
+  border-color: transparent;
+  background: transparent;
+  color: rgba(248, 245, 239, 0.72);
+}
+
+.atelier-btn-ghost:hover,
+.atelier-btn-ghost:focus-visible {
+  background: transparent;
+  border-color: transparent;
+  color: #f3debf;
+}
+
+.atelier-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.atelier-nav .atelier-btn {
+  margin-top: 0;
+}
+
+.atelier-nav button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.scent-result .lead {
+  color: #f1e7dc;
+}
+
+.scent-result-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 24px;
+  margin: 28px 0;
+}
+
+.scent-result-meta dt {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e8c4a8;
+}
+
+.scent-result-meta dd {
+  margin: 4px 0 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 20px;
+}
+
+.scent-result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+  align-items: center;
+  margin-top: 18px;
+}
+
+.scent-result-actions .atelier-btn {
+  margin-top: 0;
+}
+
+.scent-result-status {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #e8c4a8;
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+  margin-top: 10px;
+}
+
+.footer-links a:hover {
+  color: #e8c4a8;
+}
+
+@keyframes bottle-pulse {
+  50% { transform: scale(1.4); opacity: 0.5; }
+}
+
+@media (max-width: 1180px) {
+  nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 980px) {
+  .scent-families,
+  .archive-library-head,
+  .atelier-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .atelier-page.is-reveal .atelier-stage {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .atelier-page.is-reveal .atelier-bottle {
+    height: auto;
+  }
+
+  .atelier-page.is-reveal .bottle-canvas {
+    height: min(58vh, 420px);
+    width: min(240px, 70%);
+  }
+
+  .scent-ref-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .scent-ref-notes {
+    display: none;
+  }
+
+  .atelier-bottle {
+    height: 34vh;
+  }
+
+  .bottle-canvas {
+    height: 34vh;
+    width: min(280px, 70%);
+  }
+
+  .atelier-panel {
+    padding: 12px 7vw 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .archive-hero {
+    padding: 90px 7vw 70px;
+  }
+
+  .archive-hero h1 {
+    font-size: 52px;
+  }
+
+  .scent-search-field input {
+    font-size: 20px;
+  }
+
+  .scent-filters-desktop {
+    display: none;
+  }
+
+  .scent-filters-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(33, 25, 22, 0.18);
+    background: none;
+    padding: 10px 14px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-size: 10px;
+    cursor: pointer;
+  }
+
+  .scent-filter-sheet {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(16, 10, 9, 0.35);
+    align-items: flex-end;
+  }
+
+  .scent-filter-sheet aside {
+    width: 100%;
+    background: #f8f5ef;
+    padding: 24px 22px 28px;
+  }
+
+  .scent-filter-sheet header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    background: none;
+    border: 0;
+    padding: 0 0 16px;
+    position: static;
+  }
+
+  .choice-board,
+  .note-selector,
+  .intensity-scale,
+  .scent-result-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .atelier-page.is-reveal .scent-result-meta {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .scent-ref-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .archive-hero-photo,
+  .bottle-loader span {
+    animation: none;
+    transform: none;
+  }
+
+  .sparkles-text svg {
+    display: none;
+  }
+}
+
+.bottle-studio-mode {
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bottle-studio-mode .page-transition {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.bottle-studio {
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: 18px 5vw 28px;
+  background:
+    radial-gradient(circle at 50% 18%, rgba(232, 210, 162, 0.16), transparent 28%),
+    linear-gradient(180deg, #f8f5ef 0%, #ece4d8 100%);
+}
+
+.bottle-studio-copy {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.bottle-studio-copy h1 {
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  line-height: 0.86;
+  margin: 8px 0 10px;
+}
+
+.bottle-studio-copy .lead {
+  margin: 0 auto;
+  font-size: 18px;
+}
+
+.bottle-studio-canvas {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.bottle-studio-captions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.bottle-studio-captions small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 0.28em;
+}
+
+.bottle-studio-captions strong {
+  display: block;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 18px;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.bottle-studio-captions span {
+  display: block;
+  margin-top: 4px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8c3446;
+}
+
+@media (max-width: 760px) {
+  .bottle-studio {
+    padding: 12px 4vw 18px;
+  }
+
+  .bottle-studio-copy .lead {
+    display: none;
+  }
+
+  .bottle-studio-captions {
+    gap: 6px;
+  }
+
+  .bottle-studio-captions strong {
+    font-size: 13px;
+  }
+
+  .bottle-studio-captions span {
+    display: none;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.shop-scene {
+  color: #f8f5ef;
+}
+
+.shop-gallery-top {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
+  gap: 24px 40px;
+  align-items: end;
+  margin-bottom: 12px;
+}
+
+.shop-gallery-top .collection-scene-copy {
+  margin-bottom: 0;
+}
+
+.shop-gallery-head {
+  position: relative;
+  z-index: 2;
+  height: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  background: none;
+  border: 0;
+  display: block;
+}
+
+.shop-gallery-head .eyebrow,
+.shop-gallery-head .eyebrow .shiny-text {
+  color: #f0d4b8;
+}
+
+.shop-gallery-head h1 {
+  position: relative;
+  z-index: 2;
+  display: block;
+  margin: 6px 0 8px;
+  font-size: clamp(2.2rem, 4.4vw, 3.8rem);
+  line-height: 0.86;
+  letter-spacing: -0.05em;
+  color: #fffaf3;
+}
+
+.shop-gallery-head .lead {
+  color: #f1e6da;
+  max-width: 460px;
+}
+
+.shop-gallery-tools {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 10px;
+  max-width: none;
+  margin: 0;
+}
+
+.shop-search,
+.shop-filter-toggle {
+  min-height: 48px;
+}
+
+.shop-filter {
+  position: relative;
+  flex: 0 0 180px;
+}
+
+.shop-filter-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 54px;
+  padding: 8px 14px 8px 16px;
+  border: 1px solid rgba(255, 248, 240, 0.22);
+  background: rgba(16, 10, 9, 0.42);
+  box-shadow: 0 10px 30px rgba(16, 10, 9, 0.18);
+  color: #fffaf3;
+  cursor: pointer;
+  text-align: left;
+}
+
+.shop-filter-toggle span {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.shop-filter-toggle small {
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e8c4a8;
+}
+
+.shop-filter-toggle svg {
+  flex-shrink: 0;
+  color: #f0d4b8;
+  transition: transform 0.25s ease;
+}
+
+.shop-filter.is-open .shop-filter-toggle {
+  border-color: rgba(255, 248, 240, 0.42);
+}
+
+.shop-filter.is-open .shop-filter-toggle svg {
+  transform: rotate(180deg);
+}
+
+.shop-filter-menu {
+  position: absolute;
+  z-index: 6;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  display: grid;
+  max-height: min(320px, 42vh);
+  overflow: auto;
+  padding: 8px;
+  border: 1px solid rgba(255, 248, 240, 0.18);
+  background: rgba(22, 14, 13, 0.94);
+  box-shadow: 0 18px 40px rgba(16, 10, 9, 0.45);
+}
+
+.shop-filter-menu button {
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  background: transparent;
+  color: #fffaf3;
+  text-align: left;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+.shop-filter-menu button:hover,
+.shop-filter-menu button:focus-visible,
+.shop-filter-menu button.is-active {
+  background: rgba(255, 248, 240, 0.08);
+}
+
+.shop-search {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex: 1 1 280px;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  max-width: 680px;
+  min-height: 54px;
+  padding: 0 8px 0 16px;
+  border: 1px solid rgba(255, 248, 240, 0.22);
+  background: rgba(16, 10, 9, 0.42);
+  box-shadow: 0 10px 30px rgba(16, 10, 9, 0.18);
+  color: #fffaf3;
+  cursor: text;
+  transition:
+    border-color 0.45s ease,
+    background 0.45s ease,
+    box-shadow 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    color 0.35s ease;
+}
+
+.shop-search > * {
+  position: relative;
+  z-index: 1;
+}
+
+.shop-search::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(255, 236, 210, 0.16), transparent 46%),
+    radial-gradient(120% 90% at 8% 50%, rgba(255, 228, 190, 0.2), transparent 58%);
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+
+.shop-search::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    108deg,
+    transparent 28%,
+    rgba(255, 248, 236, 0.22) 48%,
+    transparent 68%
+  );
+  transform: translateX(-130%);
+  opacity: 0;
+}
+
+.shop-search svg {
+  flex-shrink: 0;
+  color: #f0d4b8;
+  transition:
+    color 0.35s ease,
+    filter 0.45s ease,
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shop-search input {
+  flex: 1;
+  min-width: 0;
+  height: 52px;
+  border: 0;
+  background: transparent;
+  color: #fffaf3;
+  padding: 0;
+  outline: 0;
+  font-family: Manrope, sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.01em;
+}
+
+.shop-search input::placeholder {
+  color: rgba(241, 230, 218, 0.55);
+  transition: color 0.35s ease;
+}
+
+.shop-search input::-webkit-search-decoration,
+.shop-search input::-webkit-search-cancel-button,
+.shop-search input::-webkit-search-results-button,
+.shop-search input::-webkit-search-results-decoration {
+  appearance: none;
+}
+
+.shop-search:hover {
+  border-color: rgba(255, 248, 240, 0.34);
+  background: rgba(24, 16, 13, 0.5);
+}
+
+.shop-search:active {
+  border-color: rgba(255, 244, 228, 0.82);
+  background: linear-gradient(180deg, rgba(58, 42, 32, 0.78), rgba(26, 16, 13, 0.68));
+  box-shadow:
+    0 0 0 1px rgba(255, 236, 210, 0.28),
+    0 0 36px rgba(232, 196, 168, 0.28),
+    0 12px 34px rgba(16, 10, 9, 0.28),
+    inset 0 1px 0 rgba(255, 248, 240, 0.28);
+}
+
+.shop-search:focus-within,
+.shop-search.is-lit {
+  border-color: rgba(255, 236, 210, 0.72);
+  background: linear-gradient(180deg, rgba(46, 34, 26, 0.74), rgba(18, 12, 10, 0.64));
+  box-shadow:
+    0 0 0 1px rgba(255, 236, 210, 0.2),
+    0 0 28px rgba(232, 196, 168, 0.24),
+    0 14px 40px rgba(16, 10, 9, 0.28),
+    inset 0 1px 0 rgba(255, 248, 240, 0.22);
+}
+
+.shop-search:focus-within::before,
+.shop-search.is-lit::before {
+  opacity: 1;
+}
+
+.shop-search:focus-within::after {
+  opacity: 1;
+  animation: shop-search-sheen 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shop-search:focus-within svg,
+.shop-search.is-lit svg {
+  color: #fff6e8;
+  filter: drop-shadow(0 0 8px rgba(255, 228, 190, 0.55));
+  transform: scale(1.06);
+}
+
+.shop-search:focus-within input::placeholder,
+.shop-search.is-lit input::placeholder {
+  color: rgba(255, 244, 228, 0.72);
+}
+
+@keyframes shop-search-sheen {
+  from {
+    transform: translateX(-130%);
+    opacity: 0;
+  }
+
+  18% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translateX(130%);
+    opacity: 0;
+  }
+}
+
+.shop-search-clear {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: rgba(255, 248, 240, 0.08);
+  color: #fffaf3;
+  cursor: pointer;
+}
+
+.shop-search-clear:hover,
+.shop-search-clear:focus-visible {
+  background: rgba(255, 248, 240, 0.16);
+}
+
+.shop-search-count {
+  flex-shrink: 0;
+  padding: 0 12px 0 4px;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e8c4a8;
+  white-space: nowrap;
+  transition: color 0.35s ease;
+}
+
+.shop-search:focus-within .shop-search-count,
+.shop-search.is-lit .shop-search-count {
+  color: #fff1dc;
+}
+
+.shop-gallery-empty {
+  flex: 0 0 auto;
+  align-self: center;
+  color: #f1e6da;
+}
+
+.shop-rail-wrap {
+  position: relative;
+  min-height: 0;
+  --shop-progress: 0;
+}
+
+.shop-rail-fade {
+  position: absolute;
+  z-index: 4;
+  top: 0;
+  bottom: 42px;
+  width: min(72px, 8vw);
+  pointer-events: none;
+}
+
+.shop-rail-fade.is-left {
+  left: 0;
+  background: linear-gradient(90deg, rgba(16, 10, 9, 0.55), transparent);
+}
+
+.shop-rail-fade.is-right {
+  right: 0;
+  background: linear-gradient(270deg, rgba(16, 10, 9, 0.55), transparent);
+}
+
+.shop-scene .products.shop-rail {
+  display: flex;
+  flex-wrap: nowrap;
+  align-content: stretch;
+  gap: 16px;
+  height: 100%;
+  min-height: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.shop-scene .products.shop-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.shop-scene .products.shop-rail:active {
+  cursor: grabbing;
+}
+
+.shop-scene .products.shop-rail:focus-visible {
+  outline: 1px solid rgba(232, 196, 168, 0.35);
+  outline-offset: 4px;
+}
+
+.shop-scene .shop-rail article {
+  flex: 0 0 calc((100% - 48px) / 4);
+  width: calc((100% - 48px) / 4);
+  height: 100%;
+  will-change: transform, opacity;
+}
+
+.shop-rail-meter {
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 22px;
+  align-items: center;
+  margin-top: 10px;
+  color: #f0d4b8;
+}
+
+.shop-rail-link {
+  border: 0;
+  padding: 0 0 6px;
+  background: none;
+  color: #fffaf3;
+  font-size: 10px;
+  letter-spacing: 0.21em;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgba(255, 248, 240, 0.45);
+  cursor: pointer;
+}
+
+.shop-rail-link:hover,
+.shop-rail-link:focus-visible {
+  color: #e8c4a8;
+  border-bottom-color: #e8c4a8;
+}
+
+.shop-rail-link:disabled {
+  opacity: 0.28;
+  cursor: default;
+  border-bottom-color: rgba(255, 248, 240, 0.18);
+}
+
+.shop-rail-track {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+}
+
+.shop-rail-track span {
+  font-size: 10px;
+  letter-spacing: 0.24em;
+  color: #fffaf3;
+}
+
+.shop-rail-track b {
+  position: relative;
+  display: block;
+  height: 1px;
+  background: rgba(255, 248, 240, 0.18);
+}
+
+.shop-rail-track b i {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: calc(var(--shop-progress, 0) * 100%);
+  background: #e8c4a8;
+}
+
+.shop-rail-track b em {
+  position: absolute;
+  top: 50%;
+  left: calc(var(--shop-progress, 0) * 100%);
+  width: 7px;
+  height: 7px;
+  border: 1px solid #e8c4a8;
+  background: #160e0d;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-scene .shop-rail article {
+    transform: none;
+    opacity: 1;
+  }
+
+  .shop-search,
+  .shop-search svg,
+  .shop-search::before,
+  .shop-search::after {
+    transition: none;
+    animation: none;
+    transform: none;
+  }
+}
+
+@media (max-width: 1100px) {
+  .shop-gallery-top {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .shop-scene .shop-rail article {
+    flex-basis: calc((100% - 32px) / 3);
+    width: calc((100% - 32px) / 3);
+  }
+}
+
+@media (max-width: 760px) {
+  .shop-gallery-top {
+    margin-bottom: 10px;
+  }
+
+  .shop-gallery-tools {
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+
+  .shop-search {
+    flex: 1 1 100%;
+    max-width: none;
+    min-height: 48px;
+    padding: 0 6px 0 12px;
+  }
+
+  .shop-filter {
+    flex: 1 1 100%;
+  }
+
+  .shop-search input {
+    height: 46px;
+    font-size: 13px;
+  }
+
+  .shop-search-count {
+    display: none;
+  }
+
+  .shop-scene .shop-rail article {
+    flex-basis: calc((100% - 12px) / 2);
+    width: calc((100% - 12px) / 2);
+  }
+
+  .shop-rail-link {
+    display: none;
+  }
+
+  .shop-rail-meter {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-scene .products article h3 {
+    font-size: 18px;
+  }
+}

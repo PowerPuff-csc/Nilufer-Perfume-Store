@@ -1,0 +1,26 @@
+.scroll-reveal {
+  margin: 0;
+}
+
+.scroll-reveal-text {
+  display: inline;
+}
+
+.word {
+  display: inline-block;
+}
+
+.story-scroll-reveal,
+.story-scroll-reveal .scroll-reveal-text {
+  font: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word {
+    opacity: 1 !important;
+    filter: none !important;
+  }
+}

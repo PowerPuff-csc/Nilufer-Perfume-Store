@@ -1,0 +1,612 @@
+.cinema-hero{min-height:calc(100svh - 42px);position:relative;display:flex;align-items:center;padding:8vw;background:linear-gradient(90deg,rgba(12,7,6,.84),rgba(12,7,6,.42) 48%,transparent 78%),url('/images/nilufer-hero.png') center/cover fixed;color:#f8f5ef}
+.cinema-copy{max-width:760px}.cinema-hero h1{font-size:clamp(4.5rem,9vw,9.5rem);line-height:.76;letter-spacing:-.06em;margin:22px 0}.cinema-hero .lead{color:#f1e7dc}.cinema-link{display:inline-flex;align-items:center;gap:12px;margin-top:32px;border-bottom:1px solid;padding-bottom:8px;font-size:10px;letter-spacing:.21em;text-transform:uppercase}.scroll-cue{position:absolute;bottom:25px;left:50%;font-size:8px;letter-spacing:.25em}.cinema-chapter{min-height:110svh;display:flex;align-items:center;padding:8vw;background-size:cover;background-position:center;background-attachment:fixed;color:#f8f5ef}.lily-chapter{background-image:linear-gradient(90deg,transparent,rgba(10,7,6,.78)),url('/images/nilufer-lily-story.png')}.collection-chapter{background-image:linear-gradient(90deg,rgba(10,7,6,.78),transparent),url('/images/nilufer-collection.png')}.chapter-copy{max-width:650px}.chapter-copy.right{margin-left:auto}.chapter-copy h2{font-size:clamp(4rem,7vw,8rem);line-height:.82;margin:15px 0 30px}.chapter-copy p:not(.eyebrow){font:italic 23px/1.5 'Cormorant Garamond',serif;max-width:470px}.cinema-quote{min-height:80svh;display:grid;place-items:center;text-align:center;background:#211916;color:#f8f5ef;padding:60px 20px}.cinema-quote p{font:italic clamp(3rem,7vw,8rem)/.9 'Cormorant Garamond',serif;margin:0}.cinematic-products{background:#eaded1}
+@media(max-width:760px){.cinema-hero,.cinema-chapter{background-attachment:scroll;padding:90px 7vw}.cinema-hero{background-position:64% center;align-items:flex-end;padding-bottom:100px}.cinema-hero h1{font-size:58px}.chapter-copy.right{margin-left:0}.chapter-copy h2{font-size:54px}.lily-chapter{background-position:38% center}.collection-chapter{background-position:60% center}}
+@media(prefers-reduced-motion:reduce){.cinema-hero,.cinema-chapter{background-attachment:scroll}}
+/* Cinematic product photography */
+
+.product-visual {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  background: #1a1110;
+}
+
+.product-visual img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-image-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(20, 10, 9, 0.05) 30%,
+      rgba(20, 10, 9, 0.55) 100%
+    );
+}
+
+.product-number {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  color: #f8f5ef;
+  font-size: 10px;
+  letter-spacing: 0.24em;
+}
+
+.product-focus {
+  position: relative;
+  min-height: 680px;
+  overflow: hidden;
+  background: #160e0d;
+}
+
+.product-focus::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 10, 9, 0) 45%,
+    rgba(20, 10, 9, 0.42) 100%
+  );
+}
+
+.product-focus img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 680px;
+  object-fit: cover;
+}
+
+.products article {
+  overflow: hidden;
+}
+
+.products article:hover h3 {
+  color: #8c3446;
+}
+
+@media (max-width: 760px) {
+  .product-visual {
+    height: 500px;
+  }
+
+  .product-focus,
+  .product-focus img {
+    min-height: 480px;
+  }
+}
+/* Fullscreen cinematic homepage */
+
+.cinema-hero {
+  position: relative;
+  min-height: calc(100svh - 42px);
+  display: flex;
+  align-items: center;
+  padding: 8vw;
+  color: #f8f5ef;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(12, 7, 6, 0.84) 0%,
+      rgba(12, 7, 6, 0.48) 47%,
+      rgba(12, 7, 6, 0.05) 78%
+    ),
+    url("/images/nilufer-hero.png") center / cover fixed;
+}
+
+.cinema-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.cinema-hero .eyebrow {
+  color: #e6c7b1;
+}
+
+.cinema-hero h1 {
+  margin: 20px 0;
+  font-size: clamp(4.6rem, 9vw, 9.5rem);
+  line-height: 0.76;
+  letter-spacing: -0.06em;
+}
+
+.cinema-hero .lead {
+  max-width: 500px;
+  color: #f1e7dc;
+}
+
+.cinema-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 34px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid currentColor;
+  color: inherit;
+  font-size: 10px;
+  letter-spacing: 0.21em;
+  text-transform: uppercase;
+  transition: color 0.35s ease;
+}
+
+.cinema-link:hover {
+  color: #d8aaaf;
+}
+
+.scroll-cue {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  color: #f8f5ef;
+  font-size: 8px;
+  letter-spacing: 0.25em;
+  transform: translateX(-50%);
+}
+
+.cinema-chapter {
+  min-height: 110svh;
+  display: flex;
+  align-items: center;
+  padding: 8vw;
+  color: #f8f5ef;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.lily-chapter {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(10, 7, 6, 0.03),
+      rgba(10, 7, 6, 0.8)
+    ),
+    url("/images/nilufer-lily-story.png");
+}
+
+.collection-chapter {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(10, 7, 6, 0.8),
+      rgba(10, 7, 6, 0.04)
+    ),
+    url("/images/nilufer-collection.png");
+}
+
+.chapter-copy {
+  max-width: 680px;
+}
+
+.chapter-copy.right {
+  margin-left: auto;
+}
+
+.chapter-copy .eyebrow {
+  color: #e6c7b1;
+}
+
+.chapter-copy h2 {
+  margin: 18px 0 30px;
+  font-size: clamp(4rem, 7vw, 8rem);
+  line-height: 0.82;
+}
+
+.chapter-copy p:not(.eyebrow) {
+  max-width: 480px;
+  color: #f1e7dc;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 23px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.cinema-quote {
+  min-height: 80svh;
+  display: grid;
+  place-items: center;
+  padding: 60px 20px;
+  color: #f8f5ef;
+  background: #211916;
+  text-align: center;
+}
+
+.cinema-quote p {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(3rem, 7vw, 8rem);
+  font-style: italic;
+  line-height: 0.9;
+}
+
+@media (max-width: 760px) {
+  .cinema-hero,
+  .cinema-chapter {
+    padding: 90px 7vw;
+    background-attachment: scroll;
+  }
+
+  .cinema-hero {
+    align-items: flex-end;
+    padding-bottom: 100px;
+    background-position: 64% center;
+  }
+
+  .cinema-hero h1 {
+    font-size: 58px;
+  }
+
+  .chapter-copy.right {
+    margin-left: 0;
+  }
+
+  .chapter-copy h2 {
+    font-size: 54px;
+  }
+
+  .lily-chapter {
+    background-position: 38% center;
+  }
+
+  .collection-chapter {
+    background-position: 60% center;
+  }
+}
+.story {
+  width: 100%;
+  overflow: visible;
+  color: #fff;
+  background: #160e0d;
+}
+
+.story-cinema {
+  position: relative;
+
+  width: 100%;
+  height: 100vh;
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+/* subtle cinematic color treatment */
+.story-overlay {
+  position: absolute;
+  inset: 0;
+
+  z-index: 1;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(60, 48, 34, 0.28) 0%,
+      rgba(60, 48, 34, 0.12) 42%,
+      rgba(60, 48, 34, 0.02) 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 245, 225, 0.03),
+      transparent 45%,
+      rgba(40, 32, 23, 0.12)
+    );
+}
+
+
+/* atelier = subtle olive */
+.story-atelier .story-overlay {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(48, 61, 40, 0.30) 0%,
+      rgba(48, 61, 40, 0.12) 45%,
+      rgba(48, 61, 40, 0.02) 75%,
+      transparent 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(235, 229, 205, 0.03),
+      transparent 45%,
+      rgba(30, 40, 26, 0.13)
+    );
+}
+
+
+/* text */
+.story-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 720px;
+
+  padding: 8vw;
+}
+
+
+.story-content h1,
+.story-content h2 {
+  margin: 20px 0 30px;
+
+  font-size: clamp(
+    48px,
+    7vw,
+    100px
+  );
+
+  line-height: 0.95;
+
+  font-weight: 400;
+
+  letter-spacing: -0.045em;
+
+  color: #fffefa;
+
+  text-shadow:
+    0 2px 18px rgba(35, 28, 20, 0.22);
+}
+
+
+.story-content .lead {
+  max-width: 470px;
+
+  margin: 0;
+
+  font-size: clamp(
+    14px,
+    1.2vw,
+    17px
+  );
+
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.86);
+
+  text-shadow:
+    0 2px 14px rgba(30, 25, 18, 0.20);
+}
+
+
+/* second section text position */
+.story-content-right {
+  margin-left: auto;
+}
+
+
+/* scroll */
+.story-scroll {
+  position: absolute;
+
+  z-index: 3;
+
+  left: 8vw;
+  bottom: 35px;
+
+  font-size: 9px;
+
+  letter-spacing: 0.22em;
+
+  color: rgba(255, 255, 255, 0.82);
+}
+
+
+/* mobile */
+@media (max-width: 700px) {
+
+  .story-cinema {
+    height: 100svh;
+    min-height: 100svh;
+
+    align-items: flex-end;
+
+    background-position: center;
+  }
+
+  .story-content {
+    width: 100%;
+
+    padding: 28px;
+
+    padding-bottom: 105px;
+  }
+
+  .story-content-right {
+    margin-left: 0;
+  }
+
+  .story-content h1,
+  .story-content h2 {
+    font-size: clamp(
+      44px,
+      13vw,
+      70px
+    );
+
+    line-height: 0.94;
+
+    margin-bottom: 20px;
+  }
+
+  .story-content .lead {
+    max-width: 340px;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+  }
+
+  .story-scroll {
+    left: 28px;
+    bottom: 30px;
+
+    font-size: 8px;
+  }
+
+}
+
+/* Home signature row — one viewport, cards sized to the collection */
+
+.signature-stage {
+  box-sizing: border-box;
+  height: calc(100svh - 84px);
+  min-height: calc(100svh - 84px);
+  max-height: calc(100svh - 84px);
+  padding: 20px 5vw 24px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #f8f5ef;
+}
+
+.signature-stage > .eyebrow,
+.signature-stage > h2,
+.signature-stage > .status-message {
+  flex-shrink: 0;
+}
+
+.signature-stage > .eyebrow {
+  margin: 0;
+}
+
+.signature-stage > h2 {
+  margin: 6px 0 16px;
+  font-size: clamp(2.4rem, 4.6vw, 4.2rem);
+  line-height: 0.88;
+}
+
+.signature-stage .products {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: repeat(var(--signature-cols, 4), minmax(0, 1fr));
+  grid-auto-rows: minmax(0, 1fr);
+  gap: 14px;
+  align-content: stretch;
+  background: none;
+}
+
+.signature-stage .products article,
+.signature-stage .product-spotlight {
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.signature-stage .product-spotlight > a {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.signature-stage .product-tilt,
+.signature-stage .product-tilt .tilted-card-inner {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  height: auto !important;
+}
+
+.signature-stage .product-visual {
+  flex: 1;
+  width: 100%;
+  height: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.signature-stage .product-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.signature-stage .products article p {
+  display: none;
+}
+
+.signature-stage .products small,
+.signature-stage .products h3,
+.signature-stage .price {
+  flex-shrink: 0;
+}
+
+.signature-stage .products small {
+  margin-top: 8px;
+}
+
+.signature-stage .products h3 {
+  font-size: clamp(18px, 1.7vw, 26px);
+  margin: 2px 0 0;
+}
+
+.signature-stage .price {
+  margin-top: 6px;
+}
+
+@media (max-width: 1100px) {
+  .signature-stage .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .signature-stage {
+    height: calc(100svh - 68px);
+    min-height: calc(100svh - 68px);
+    max-height: calc(100svh - 68px);
+    padding: 14px 5vw 16px;
+  }
+
+  .signature-stage > h2 {
+    margin: 4px 0 10px;
+    font-size: clamp(1.9rem, 8vw, 2.6rem);
+  }
+
+  .signature-stage .products {
+    gap: 8px;
+  }
+
+  .signature-stage .products small {
+    margin-top: 5px;
+    font-size: 8px;
+  }
+
+  .signature-stage .products h3 {
+    font-size: 15px;
+  }
+
+  .signature-stage .price {
+    margin-top: 4px;
+    font-size: 15px;
+  }
+
+  .signature-stage .price button {
+    width: 28px;
+    height: 28px;
+  }
+}

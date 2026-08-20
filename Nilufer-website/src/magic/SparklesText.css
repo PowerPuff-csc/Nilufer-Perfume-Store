@@ -1,0 +1,19 @@
+.sparkles-text {
+  position: relative;
+  display: inline-block;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.sparkles-text-label {
+  position: relative;
+  z-index: 1;
+}
+
+.sparkles-text svg {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
